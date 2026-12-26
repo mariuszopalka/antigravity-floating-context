@@ -31,5 +31,10 @@ python context_tracker.py
 - Windows OS
 - Python 3.x (Uses the built-in `tkinter` library, so no `pip install` is required)
 
+## Related reading
+- [Antigravity vs Gemini App: Which One Do You Need?](https://creativelicense.eu/ai-news/antigravity-vs-gemini-app-which-one-do-you-need/)
+
+Made by [Mariusz Opalka](https://creativelicense.eu/), email developer and automation specialist.
+
 ## License
 MIT
